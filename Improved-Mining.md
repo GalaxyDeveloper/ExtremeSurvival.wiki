@@ -1,6 +1,6 @@
 ##Improved Mining
 
-In ExtremeSurvival the difficulty in mining is greatly increased, although it s still in alpha, you have to pay attention to whats around you and what your mining!
+In ExtremeSurvival the difficulty in mining is greatly increased, although it is still in alpha, you have to pay attention to whats around you and what your mining!
 
 ###Softening Stone
 
