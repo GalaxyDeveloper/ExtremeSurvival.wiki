@@ -12,35 +12,16 @@ In ExtremeSurvival, there is no wooden tools nor the original recipe for the cra
 
 This is the flint version of the axe, craft it using flint and a stick for the handle.
 
-F = Flint
-S = Stick
-X = Air
-
-Recipe;
-FF
-SX 
+INSERT PICTURE HERE
 
 **Flint Mattock**
 
 This is the flint version of the pickaxe, craft it using flint , a stick and a plank.
 
-F = Flint
-S = Stick
-P = Oak Plank
-X = Air
-
-Recipe;
-FP
-SF
+INSERT PICTURE HERE
 
 **Flint Spade**
 
 This is the flint version of the shovel, craft it using flint and a stick.
 
-F = Flint
-S = Stick
-X = Air
-
-Recipe;
-FX
-SX
+INSERT PICTURE HERE
